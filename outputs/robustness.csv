@@ -1,0 +1,7 @@
+case,discom_frac,note,base,ai,uplift_pct,loss_base,loss_ai,min_margin_ai
+Reference,0.1499,recalibrated to 78%,78.0001,90.6181,16.1768,10.0,7.7851,14.2103
+Grid 4.35:1 (0.23),0.2576,recalibrated to 78%,78.0004,88.1629,13.0289,10.1048,7.8258,14.4132
+Grid 3.7:1 (0.27),0.0834,recalibrated to 78%,78.0,92.3068,18.342,9.9095,7.7401,13.5626
+Grid 3.3:1 (0.30),0.0259,recalibrated to 78%,78.0028,93.9231,20.4099,9.7902,7.6868,12.2265
+Status quo bids at expected price,0.3553,recalibrated to 78%,78.0001,91.9009,17.8216,9.9855,7.7922,14.933
+Status quo bids expected + 0.50,0.0408,recalibrated to 78%,78.0001,88.8958,13.9688,9.9928,7.7406,12.5738

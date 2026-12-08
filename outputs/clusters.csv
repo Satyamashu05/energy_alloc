@@ -1,0 +1,6 @@
+cluster,reliability_before,reliability_after,losses_before,losses_after,margin_before,margin_after
+Delhi NCR,67.1201,83.5043,10.0988,7.6596,13.8167,23.7014
+Mumbai MMR,72.1632,89.7427,10.1429,8.1683,13.8544,23.0465
+Bengaluru,87.7578,96.1804,9.6861,7.5659,13.2199,19.3181
+Hyderabad,92.0656,98.1669,9.8983,7.6703,9.5616,14.9701
+Chennai,94.9301,97.5748,10.1318,7.7678,5.0456,14.2106

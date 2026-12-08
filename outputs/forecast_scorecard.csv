@@ -1,0 +1,31 @@
+period,target,model,mae,rmse,wape,bias,cover80,cover80_raw,pinball
+FY25 validation,dc,Status quo,3.19,4.712,11.216,-0.378,,,
+FY25 validation,dc,Ridge,2.392,3.504,8.412,0.059,,,
+FY25 validation,dc,LightGBM + CQR,2.209,3.267,7.767,-0.558,78.806,75.505,0.705
+FY26 test,dc,Status quo,3.691,5.544,11.116,-0.299,,,
+FY26 test,dc,Ridge,2.751,4.065,8.286,-0.071,,,
+FY26 test,dc,LightGBM + CQR,2.576,3.827,7.758,-0.558,78.363,75.947,0.825
+FY25 validation,swap,Status quo,1.438,2.151,11.347,-0.399,,,
+FY25 validation,swap,Ridge,1.079,1.602,8.511,0.082,,,
+FY25 validation,swap,LightGBM + CQR,0.99,1.491,7.808,-0.663,78.756,75.694,0.316
+FY26 test,swap,Status quo,1.655,2.508,11.181,-0.306,,,
+FY26 test,swap,Ridge,1.245,1.868,8.413,0.011,,,
+FY26 test,swap,LightGBM + CQR,1.155,1.748,7.806,-0.574,78.434,75.886,0.371
+FY25 validation,solar,Status quo,1.8,4.552,15.757,0.025,,,
+FY25 validation,solar,Ridge,1.098,2.31,9.613,-0.025,,,
+FY25 validation,solar,LightGBM + CQR,0.845,1.893,7.397,-0.182,88.436,87.737,0.27
+FY26 test,solar,Status quo,1.854,4.757,15.96,0.043,,,
+FY26 test,solar,Ridge,1.046,2.235,9.001,0.571,,,
+FY26 test,solar,LightGBM + CQR,0.812,1.858,6.988,0.122,88.719,88.42,0.26
+FY25 validation,wind,Status quo,3.576,6.173,59.104,0.055,,,
+FY25 validation,wind,Ridge,1.699,2.894,28.079,-0.268,,,
+FY25 validation,wind,LightGBM + CQR,1.573,2.804,26.004,-4.1,79.952,77.861,0.498
+FY26 test,wind,Status quo,3.664,6.385,53.706,-0.032,,,
+FY26 test,wind,Ridge,1.813,3.062,26.565,0.64,,,
+FY26 test,wind,LightGBM + CQR,1.654,2.97,24.246,-3.264,80.678,78.6,0.526
+FY25 validation,price,Status quo,0.849,1.223,19.003,0.008,,,
+FY25 validation,price,Ridge,0.766,1.041,17.138,2.204,,,
+FY25 validation,price,LightGBM + CQR,0.742,1.032,16.601,1.234,79.863,62.443,0.237
+FY26 test,price,Status quo,0.563,1.04,14.636,-0.187,,,
+FY26 test,price,Ridge,0.618,0.941,16.076,2.456,,,
+FY26 test,price,LightGBM + CQR,0.541,0.945,14.053,0.916,77.694,74.098,0.191

@@ -1,0 +1,59 @@
+parameter,value,basis,note,group
+installed,336 / 288 / 240 / 180 / 156,GIVEN,,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+dc_share,0.6,GIVEN,,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+bess_mwh,67 / 58 / 48 / 36 / 31,ASSUMED,ASSUMED split: 240 stationary,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+pack_mwh,74 / 62 / 84 / 74 / 66,ASSUMED,ASSUMED split: 360 in swap packs,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+reserve,0.05,GIVEN,,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+band,0.2,GIVEN,,"GIVEN: 1,200 MW (60/40), 600 MWh, 5% reserve, +/-20% price band"
+dc_avg,55 / 44 / 30 / 20 / 17,ASSUMED,,"ASSUMED demand at FY26 scale, average MW"
+swap_avg,26 / 18 / 14 / 9 / 7,ASSUMED,,"ASSUMED demand at FY26 scale, average MW"
+growth,0.18,ASSUMED,,"ASSUMED demand at FY26 scale, average MW"
+solar_mw,50 / 35 / 75 / 60 / 50,ASSUMED,,"ASSUMED contracts, sized for about 35% of sourced energy (GIVEN)"
+wind_mw,12 / 12 / 32 / 22 / 42,ASSUMED,,"ASSUMED contracts, sized for about 35% of sourced energy (GIVEN)"
+grid_frac,0.25,ASSUMED,ASSUMED 4:1 oversubscription: sanctioned connection / installed charger MW,Grid
+discom_frac,0.1499,CALIBRATED,CALIBRATED: DISCOM contract demand / grid connection,Grid
+avail,0.95,ASSUMED,ASSUMED charger availability,Grid
+loss_seg,0.015 / 0.035 / 0.055,ASSUMED,ASSUMED marginal network loss,Grid
+loss_width,0.5 / 0.3 / 0.2,ASSUMED,ASSUMED share of connection per loss segment,Grid
+eta_dc,0.95,ASSUMED,,ASSUMED conversion and battery engineering
+standby,0.00551,CALIBRATED,CALIBRATED: energised-idle draw / rated MW,ASSUMED conversion and battery engineering
+warm_floor,0.15,ASSUMED,,ASSUMED conversion and battery engineering
+warm_margin,1.15,ASSUMED,,ASSUMED conversion and battery engineering
+aux,0.00012,ASSUMED,cooling MW per MWh of storage per degree C above 22,ASSUMED conversion and battery engineering
+bess_c,0.5,ASSUMED,,ASSUMED conversion and battery engineering
+bess_eta,0.975 / 0.955,ASSUMED,slow / fast charge,ASSUMED conversion and battery engineering
+bess_eta_dis,0.96,ASSUMED,,ASSUMED conversion and battery engineering
+bess_sd,0.0001,ASSUMED,,ASSUMED conversion and battery engineering
+bess_lo,0.1,ASSUMED,,ASSUMED conversion and battery engineering
+bess_hi,0.92,ASSUMED,,ASSUMED conversion and battery engineering
+pack_c,0.3 / 1.2,ASSUMED,,ASSUMED conversion and battery engineering
+pack_eta,0.975 / 0.94,ASSUMED,,ASSUMED conversion and battery engineering
+pack_sd,0.0004,ASSUMED,,ASSUMED conversion and battery engineering
+pack_hi,0.96,ASSUMED,,ASSUMED conversion and battery engineering
+wear_bess,0.9,ASSUMED,INR/kWh discharged,ASSUMED conversion and battery engineering
+wear_pack,0.6 / 1.1,ASSUMED,"INR/kWh charged, slow / fast",ASSUMED conversion and battery engineering
+tariff_dc,17 / 18.5 / 17.5 / 17.5 / 18,SOURCED,SOURCED range 15-25,"Commercial (INR/kWh, ex-GST)"
+tariff_swap,19.5 / 21 / 20 / 20 / 20.5,ASSUMED,ASSUMED,"Commercial (INR/kWh, ex-GST)"
+re_cost,4.6 / 5 / 4.3 / 4.6 / 4.5,ASSUMED,"ASSUMED landed, take-or-pay","Commercial (INR/kWh, ex-GST)"
+dam_adder,1.5 / 1.9 / 1.5 / 1.6 / 1.6,ASSUMED,ASSUMED open-access adders,"Commercial (INR/kWh, ex-GST)"
+discom,5.6 / 7.6 / 6 / 6.5 / 7.2,SOURCED,,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+tod_solar,0.8,ASSUMED,"ASSUMED time-of-day multiplier, 09:00-17:00",SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+tod_peak,1.2,ASSUMED,"ASSUMED time-of-day multiplier, 18:00-23:00",SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+demand_charge,0 / 75 / 200 / 100 / 138,SOURCED,SOURCED INR/kVA/month,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+wheel_fee,0.9,ASSUMED,ASSUMED inter-state scheduling charge,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+wheel_loss,0.035,ASSUMED,ASSUMED inter-state transmission loss,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+revenue_share,0.14,ASSUMED,"ASSUMED site host, payments, aggregator",SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+fixed_opex,9073,CALIBRATED,CALIBRATED INR/kW/year,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+platform_opex,18,ASSUMED,ASSUMED INR crore/year,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+platform_capex,90,ASSUMED,ASSUMED INR crore,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+move_cost,120,ASSUMED,ASSUMED INR/kWh of pack inventory trucked between metros,SOURCED base (BEE state EV tariff annexure) + ASSUMED surcharge and duty
+elast_dc,-0.35,ASSUMED,,ASSUMED behaviour
+elast_swap,-0.25,ASSUMED,,ASSUMED behaviour
+shift,0.75,ASSUMED,share of responsive demand that moves within +/-4 h,ASSUMED behaviour
+cap_fill,0.55,ASSUMED,ASSUMED pro-rata fill of buy bids when IEX clears at the INR 10 cap,ASSUMED behaviour
+bid_margin,0.25,ASSUMED,ASSUMED status quo: bid at expected price + INR 0.25,ASSUMED behaviour
+voll,8,POLICY (chosen on FY25),,"Policy settings, chosen on FY25 only"
+fair_floor,0.9,POLICY (chosen on FY25),"hourly service floor in each channel, soft","Policy settings, chosen on FY25 only"
+fair_voll,15,POLICY (chosen on FY25),"extra INR/kWh short of that floor, so swaps cannot starve DC","Policy settings, chosen on FY25 only"
+price_friction,0.05,POLICY (chosen on FY25),INR/kWh cost of a full unit of tariff change,"Policy settings, chosen on FY25 only"
+scen_z,0.5,POLICY (chosen on FY25),standard deviations for low / high day-ahead scenarios,"Policy settings, chosen on FY25 only"

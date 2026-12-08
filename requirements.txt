@@ -1,0 +1,13 @@
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+highspy==1.16.0
+matplotlib==3.11.2
+python-pptx==1.0.2
+markdown==3.11.3
+playwright==1.65.2
+openpyxl==3.1.5
+pytest==9.2.0
